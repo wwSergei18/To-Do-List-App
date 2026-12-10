@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Мои задачи</h1>
+
+    <form id="form">
+      <input type="text" id="input" placeholder="Что нужно сделать?" autocomplete="off" maxlength="200">
+      <button class="add" type="submit">Добавить</button>
+    </form>
+
+    <ul id="list"></ul>
+    <p class="empty" id="empty">Пока нет задач</p>
+
+    <div class="footer">
+      <span id="counter"></span>
+      <button class="clear" id="clear" type="button">Удалить выполненные</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
